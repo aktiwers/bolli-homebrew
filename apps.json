@@ -25,9 +25,9 @@
         "sourceUrl": "https://github.com/aktiwers/bolli-youtube",
         "rootRequired": false,
         "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.392/bolli-youtube.ipk",
-        "ipkSize": 4035836,
+        "ipkSize": 4035810,
         "ipkHash": {
-          "sha256": "55a959bbd94e524221de31ff888f5c9d88f4beef05fca812c84a698d4f7d5245"
+          "sha256": "674b0ca0682856ebf599ceecddb8d2f0b96b53c818284ffc08ebcae3f09060f6"
         }
       }
     },
