@@ -18,16 +18,21 @@
       "manifest": {
         "id": "org.bolli.youtube",
         "title": "Bolli YouTube",
-        "version": "0.1.400",
+        "version": "0.1.401",
         "type": "web",
         "appDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block and skips sponsor segments.",
         "iconUri": "https://aktiwers.github.io/bolli-homebrew/icons/org.bolli.youtube.png",
         "sourceUrl": "https://github.com/aktiwers/bolli-youtube",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.400/bolli-youtube.ipk",
-        "ipkSize": 4995132,
+        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.401/bolli-youtube.ipk",
+        "ipkSize": 5043076,
         "ipkHash": {
-          "sha256": "a6c2c3cff3f3147ddd0ec97bf5c5d8783f2c0dd0401ae378cae28299dc0c46ef"
+          "sha256": "cedf444f2c19f817a038a2b64941a7386ac7aebc0be36f05edc1ab2f516df9c2"
+        },
+        "apkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.401/bolli-youtube.apk",
+        "apkSize": 6228474,
+        "apkHash": {
+          "sha256": "04c8299e4887a3993bfd128e38ee23ad9ae40278c5bf4cef32e1be2a5a035233"
         }
       }
     },
@@ -51,6 +56,11 @@
         "ipkSize": 223486,
         "ipkHash": {
           "sha256": "05ebb43b55e54335da2eb40ddeac90ba0538200064964371669eaddcdfe44f04"
+        },
+        "apkUrl": "https://github.com/aktiwers/bolli-dr/releases/download/v0.9.84/bolli-dr.apk",
+        "apkSize": 916829,
+        "apkHash": {
+          "sha256": "496fec7868c25498fdcb6ccef5ad9e42863e41ba1340e3750af9340289f5163f"
         }
       }
     },
@@ -74,6 +84,11 @@
         "ipkSize": 590922,
         "ipkHash": {
           "sha256": "caf1a71a6838e41ddd96e260acb2c61b008fb01cf4726c6f0b81ecd9c532f4a1"
+        },
+        "apkUrl": "https://github.com/aktiwers/bolli-twitch/releases/download/v0.1.14/bolli-twitch.apk",
+        "apkSize": 1280075,
+        "apkHash": {
+          "sha256": "a0484bc4dd1099a364da9f944cc74b05fb6f35cb9d287d5dac261abdd8db7571"
         }
       }
     }
