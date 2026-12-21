@@ -46,21 +46,21 @@
       "manifest": {
         "id": "org.bolli.dr",
         "title": "Bolli DR",
-        "version": "0.9.84",
+        "version": "0.9.88",
         "type": "web",
         "appDescription": "En hurtig app til DR's live-kanaler og programmer: DR1, DR2, TVA Live, DR Ramasjang og DRTV Ekstra, Forside, Kategorier, Børn og Søg.",
         "iconUri": "https://aktiwers.github.io/bolli-homebrew/icons/org.bolli.dr.png",
         "sourceUrl": "https://github.com/aktiwers/bolli-dr",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/aktiwers/bolli-dr/releases/download/v0.9.84/bolli-dr.ipk",
-        "ipkSize": 223486,
+        "ipkUrl": "https://github.com/aktiwers/bolli-dr/releases/download/v0.9.88/bolli-dr.ipk",
+        "ipkSize": 255724,
         "ipkHash": {
-          "sha256": "05ebb43b55e54335da2eb40ddeac90ba0538200064964371669eaddcdfe44f04"
+          "sha256": "d81eddc6164b937eaf94762989050a9309ba8574a1aadd7d36f5de0f687878c4"
         },
-        "apkUrl": "https://github.com/aktiwers/bolli-dr/releases/download/v0.9.84/bolli-dr.apk",
-        "apkSize": 916829,
+        "apkUrl": "https://github.com/aktiwers/bolli-dr/releases/download/v0.9.88/bolli-dr.apk",
+        "apkSize": 948795,
         "apkHash": {
-          "sha256": "496fec7868c25498fdcb6ccef5ad9e42863e41ba1340e3750af9340289f5163f"
+          "sha256": "b581127a321bdac3ed3a5ee1e1377c048fad19283441112759032b1c7847eff3"
         }
       }
     },
