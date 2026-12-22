@@ -18,21 +18,21 @@
       "manifest": {
         "id": "org.bolli.youtube",
         "title": "Bolli YouTube",
-        "version": "0.1.404",
+        "version": "0.1.405",
         "type": "web",
         "appDescription": "A YouTube app for LG webOS TVs. It looks and works like YouTube's own TV app, but it's fast on old TVs, has ad block and skips sponsor segments.",
         "iconUri": "https://aktiwers.github.io/bolli-homebrew/icons/org.bolli.youtube.png",
         "sourceUrl": "https://github.com/aktiwers/bolli-youtube",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.404/bolli-youtube.ipk",
-        "ipkSize": 5394464,
+        "ipkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.405/bolli-youtube.ipk",
+        "ipkSize": 5407596,
         "ipkHash": {
-          "sha256": "c272da7686358bc96f6c6f3d17002338b6dc20347716fe5e7f40c09f573d33b9"
+          "sha256": "0fdc4e9a80a5311296331eba162ccbbc5f4bfb1f7ad58806b231457a9f3a4fc8"
         },
-        "apkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.404/bolli-youtube.apk",
-        "apkSize": 6575022,
+        "apkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.405/bolli-youtube.apk",
+        "apkSize": 6580453,
         "apkHash": {
-          "sha256": "a16fe457db35bd92b3230649233d8bc7b18e81af8dd3fec0c8f7c965ffa73694"
+          "sha256": "d9c600ba6ce0ab8a48ae4692f60be10fa0c4a00cdb6525b7a9b4b7c523707220"
         }
       }
     },
